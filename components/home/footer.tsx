@@ -22,6 +22,7 @@ const studentPortalLinks = [
   { label: "Download Offer Letter", href: "/download/offer-letter" },
   { label: "Update Registration Details", href: "/candidate/update" },
   { label: "Download Certificate", href: "/download/internship" },
+  { label: "Download Projects", href: "https://internshiksha.vercel.app" },
   { label: "Candidate Registration", href: "/add/candidate" },
   { label: "Verify Certificate", href: "/verify/internship" },
 ];
