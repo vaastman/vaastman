@@ -2,6 +2,7 @@
 
 import {
   IconCertificate,
+  IconDownloadFilled,
   IconEdit,
   IconFileTextFilled,
   IconLogin,
@@ -38,6 +39,11 @@ function Navbar1({
       title: "Download Certificate",
       url: "/download/internship",
       icon: <IconCertificate className="size-5" />,
+    },
+    {
+      title: "Download Projects",
+      url: "https://internshiksha.vercel.app",
+      icon: <IconDownloadFilled className="size-5" />,
     },
     {
       title: "Candidate Registration",
